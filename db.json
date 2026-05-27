@@ -1,0 +1,160 @@
+{
+  "usuarios": [
+    {
+      "id": 1778786067819,
+      "nombre": "c",
+      "email": "c@gmail.com",
+      "password": "c",
+      "rol": "docente",
+      "registro": "2026-05-14T19:14:27.819Z",
+      "foto": "1779057537063-perfil.jpg",
+      "online": false,
+      "ultimaConexion": "17/5/2026, 7:04:38 p.m."
+    },
+    {
+      "id": 1778786101480,
+      "nombre": "d",
+      "email": "d@gmail.com",
+      "password": "d",
+      "rol": "alumno",
+      "registro": "2026-05-14T19:15:01.480Z",
+      "foto": "1779064368747-perfil.jpg",
+      "online": false,
+      "ultimaConexion": "17/5/2026, 7:05:06 p.m."
+    },
+    {
+      "id": 1778790330293,
+      "nombre": "b",
+      "email": "b@gmail.com",
+      "password": "b",
+      "rol": "alumno",
+      "registro": "2026-05-14T20:25:30.293Z"
+    },
+    {
+      "id": 1779055945879,
+      "nombre": "z",
+      "email": "zolkazsamy@gmail.com",
+      "password": "z",
+      "rol": "alumno",
+      "registro": "2026-05-17T22:12:25.879Z"
+    }
+  ],
+  "alumnos": [
+    {
+      "id": 1778786101480,
+      "nombre": "d",
+      "grupo": "oc",
+      "materias": [
+        1778786137229,
+        1778790226936,
+        1779055185043
+      ]
+    },
+    {
+      "id": 1778790330293,
+      "nombre": "b",
+      "grupo": "oc",
+      "materias": [
+        1778786137229,
+        1778790226936
+      ]
+    },
+    {
+      "id": 1779055945879,
+      "nombre": "z",
+      "grupo": "Sin asignar",
+      "materias": []
+    }
+  ],
+  "materias": [
+    {
+      "id": 1778786137229,
+      "nombre": "mate"
+    },
+    {
+      "id": 1778790226936,
+      "nombre": "español"
+    },
+    {
+      "id": 1779055185043,
+      "nombre": "historia"
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": 1778786209478,
+      "alumno_id": 1778786101480,
+      "materia_id": 1778786137229,
+      "calificacion": 10
+    },
+    {
+      "id": 1778790305063,
+      "alumno_id": 1778786101480,
+      "materia_id": 1778790226936,
+      "calificacion": 9
+    },
+    {
+      "id": 1778790372556,
+      "alumno_id": 1778790330293,
+      "materia_id": 1778786137229,
+      "calificacion": 9
+    },
+    {
+      "id": 1778790372564,
+      "alumno_id": 1778790330293,
+      "materia_id": 1778790226936,
+      "calificacion": 9
+    },
+    {
+      "id": 1779055212942,
+      "alumno_id": 1778786101480,
+      "materia_id": 1779055185043,
+      "calificacion": 8
+    }
+  ],
+  "tareas": [
+    {
+      "id": 1779066259702,
+      "titulo": "u",
+      "descripcion": "f",
+      "materia_id": 1778786137229,
+      "fecha_limite": "2026-05-17",
+      "docente_id": 1778786067819,
+      "docente_nombre": "c",
+      "archivo": "1779066259691-gato.jpg",
+      "archivo_original": "gato.jpg",
+      "fecha_creacion": "17/5/2026, 7:04:19 p.m."
+    }
+  ],
+  "entregas": [],
+  "eventos": [
+    {
+      "id": 1779066273112,
+      "titulo": "boda",
+      "descripcion": "ponerse pedo",
+      "fecha": "2026-05-17",
+      "tipo": "Examen",
+      "docente_id": 1778786067819,
+      "docente_nombre": "c",
+      "fecha_creacion": "17/5/2026, 7:04:33 p.m."
+    }
+  ],
+  "mensajes": [
+    {
+      "id": 1778789280111,
+      "emisorId": 1778786101480,
+      "receptorId": 1778786067819,
+      "nombreEmisor": "d",
+      "texto": "hola",
+      "fecha": "14/5/2026, 2:08:00 p.m."
+    },
+    {
+      "id": 1779055227335,
+      "emisorId": 1778786067819,
+      "receptorId": 1778786101480,
+      "nombreEmisor": "c",
+      "texto": "a",
+      "fecha": "17/5/2026, 4:00:27 p.m."
+    }
+  ]
+}
